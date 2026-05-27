@@ -2,7 +2,7 @@
 
 
 
- [![Typing SVG](https://readme-typing-svg.demolab.com/?lines=Hi,+i'm+Dylan+Vesga.;.NET+core+and+Angular+dev.;sfbtm.)](https://git.io/typing-svg)
+ [![Typing SVG](https://readme-typing-svg.demolab.com/?lines=Hi,+i'm+Dylan+Vesga.;.NET+core+and+Angular+dev.;Always+learning.;A+seis+pies+bajo+la+luna.)](https://git.io/typing-svg)
 
 ## My Skills
 ### Languages
